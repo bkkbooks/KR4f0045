@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4f0045/WYG/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 著
+  hash: sha256:aa1a2d4c9d9bbe323c849c37012d623b54e89e65c750156779d7791557fff6b6
+metadata:
+  title: 望溪先生文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 17:59:31.381615'
+  source:
+    repository: kanripo
+    path: KR4f0045/KR4f0045_008.txt
+hash: sha256:8d4e10b1cf2409c55d6b714a51ef11cfb34ae3a6ac7271bd53d7f0fbf965127e

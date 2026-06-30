@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4f0045/SBCK/v1/juan/34
+seq: 34
+front:
+  text: 望溪先生集外文補遺目錄
+  hash: sha256:918e2aa30da589637a2563e1cf614ffe53ee70ebde103ec312cba5e69694c8dd
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4f0045_SBCK_034-1a}
+body:
+  text: 邑後學戴鈞衡編栞卷一書後五首記湯玉聲所書周官經文後書諸公贈黃尊古詩後書李雨蒼札後記時文稿興於詩三句後記時文稿有爲者譬若掘井一節後書六首與德濟齋書與陳中丞書答翁止園書答劉月三書答梁裕厚書與梁裕厚書送序二首送德濟齋廵撫甘肅序送張輅文省親序墓誌銘四首邵抑齋墓誌銘李􅆏侯墓誌銘李世蕡墓誌銘張巖舉墓誌銘墓表二首黃耕山墓表張文端公墓表代哀詞一首喬又泓哀詞尺牘四首與顧用方與沈畹叔三首聞見錄三則卷二讀書筆記史記評語
+  hash: sha256:9477b751d9881709e3288a8d82c458317fde758d33453c0c3c6d86c32f9edd51
+metadata:
+  title: 望溪先生文集
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-11 17:59:31.381615'
+  source:
+    repository: kanripo
+    path: KR4f0045/KR4f0045_034.txt
+hash: sha256:dca531271821ce1fde6713ee90249da130021be173efe76b428e11f710fe41d0
