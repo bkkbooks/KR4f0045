@@ -129,6 +129,7 @@ markers:
   - {type: indent, offset: 421, content: 　　, id: KR4f0045_krp_014-bkkind3}
   - {type: variant, offset: 421, length: 1, content: 絃, SBCK: 􅃶}
   - {type: punctuation, offset: 425, content: (, id: KR4f0045_krp_014-bkkpn1}
+  - {type: voice, offset: 425, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 426, content: ), id: KR4f0045_krp_014-bkkpn2}
   - {type: 'kr:newline', offset: 426, content: '
 
@@ -2739,4 +2740,4 @@ markers:
 
       ', id: KR4f0045_krp_014-bkkkrnewl586}
   back: []
-hash: sha256:e68abebef063572d38bea398050956821b028b125f5593e613ef6b5c9526e505
+hash: sha256:90f2840ce9ca02a181bc68a46567502eee881d4ed39b6c12b2f5a2510212afb7
